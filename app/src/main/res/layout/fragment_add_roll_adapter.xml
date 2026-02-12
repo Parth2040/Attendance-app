@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:padding="15dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:id="@+id/RollLay"
+    android:orientation="horizontal"
+    android:layout_gravity="center_vertical"
+    tools:ignore="UseCompoundDrawables">
+
+        <TextView
+            android:id="@+id/rollNo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="S001"
+            android:textColor="?colorOnSurface"
+            android:textSize="19sp"
+            tools:ignore="HardcodedText" />
+
+        <ImageView
+            android:id="@+id/editRoll"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:background="@drawable/edit"
+            android:backgroundTint="?colorOnSurface"
+            android:foreground="?selectableItemBackgroundBorderless"
+            android:contentDescription="@string/description" />
+</LinearLayout>

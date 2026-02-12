@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/NavAll"
+        android:enabled="true"
+        android:icon="@drawable/all"
+        android:title="@string/everyone"/>
+    <item
+        android:id="@+id/NavBatch1"
+        android:enabled="true"
+        android:icon="@drawable/batch"
+        android:title="@string/batch_1"/>
+    <item
+        android:id="@+id/NavBatch2"
+        android:enabled="true"
+        android:icon="@drawable/batch"
+        android:title="@string/batch_2"/>
+</menu>

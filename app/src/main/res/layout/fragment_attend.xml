@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".maingroup.Attend">
+
+    <LinearLayout
+        android:id="@+id/addStart"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="UseCompoundDrawables">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="20dp"
+            android:background="@drawable/round_add_24"
+            android:backgroundTint="?colorPrimary"
+            android:contentDescription="@string/description" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:text="@string/click_to_add_a_new_subject"
+            android:textAlignment="center"
+            android:textColor="?colorOnSurfaceVariant"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/normal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:animateLayoutChanges="true"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="15dp"-->
+<!--            android:layout_marginEnd="15dp"-->
+<!--            android:orientation="horizontal">-->
+
+<!--            <TextView-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_weight="1"-->
+<!--                android:text="@string/subjects"-->
+<!--                android:textSize="25sp" />-->
+
+<!--            <ImageView-->
+<!--                android:id="@+id/add"-->
+<!--                android:layout_width="40dp"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:background="@drawable/add"-->
+<!--                android:clickable="true"-->
+<!--                android:contentDescription="@string/description"-->
+<!--                android:focusable="true"-->
+<!--                android:foreground="?selectableItemBackgroundBorderless"-->
+<!--                tools:ignore="TouchTargetSizeCheck" />-->
+
+<!--        </LinearLayout>-->
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp" />
+
+<!--        <TextView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="15dp"-->
+<!--            android:layout_marginEnd="15dp"-->
+<!--            android:text="@string/options"-->
+<!--            android:textSize="25sp"-->
+<!--            android:visibility="gone" />-->
+
+<!--        <com.google.android.material.card.MaterialCardView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_margin="10dp"-->
+<!--            android:visibility="gone"-->
+<!--            app:cardElevation="1dp"-->
+<!--            app:strokeWidth="0dp">-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_margin="15dp"-->
+<!--                android:gravity="center"-->
+<!--                android:orientation="horizontal">-->
+
+<!--                <TextView-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:text="@string/defaultt"-->
+<!--                    android:textSize="18sp" />-->
+
+<!--                <com.google.android.material.button.MaterialButtonToggleGroup-->
+<!--                    android:id="@+id/toggleButton"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    app:checkedButton="@+id/absent"-->
+<!--                    app:selectionRequired="true"-->
+<!--                    app:singleSelection="true">-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/absent"-->
+<!--                        style="?attr/materialButtonOutlinedStyle"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="@string/absent" />-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/present"-->
+<!--                        style="?attr/materialButtonOutlinedStyle"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="@string/present" />-->
+<!--                </com.google.android.material.button.MaterialButtonToggleGroup>-->
+
+<!--            </LinearLayout>-->
+
+<!--        </com.google.android.material.card.MaterialCardView>-->
+
+<!--        <com.google.android.material.card.MaterialCardView-->
+<!--            android:id="@+id/practical"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_margin="10dp"-->
+<!--            android:visibility="gone"-->
+<!--            app:cardElevation="1dp"-->
+<!--            app:strokeWidth="0dp">-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_margin="15dp"-->
+<!--                android:gravity="center"-->
+<!--                android:orientation="horizontal">-->
+
+<!--                <TextView-->
+<!--                    android:layout_width="0dp"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_weight="1"-->
+<!--                    android:text="@string/lecture_type"-->
+<!--                    android:textSize="18sp" />-->
+
+<!--                <com.google.android.material.button.MaterialButtonToggleGroup-->
+<!--                    android:id="@+id/toggleButton2"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    app:checkedButton="@+id/theory"-->
+<!--                    app:selectionRequired="true"-->
+<!--                    app:singleSelection="true">-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/theory"-->
+<!--                        style="?attr/materialButtonOutlinedStyle"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="@string/theory" />-->
+
+<!--                    <Button-->
+<!--                        android:id="@+id/prac"-->
+<!--                        style="?attr/materialButtonOutlinedStyle"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:text="@string/practical" />-->
+<!--                </com.google.android.material.button.MaterialButtonToggleGroup>-->
+
+<!--            </LinearLayout>-->
+
+<!--        </com.google.android.material.card.MaterialCardView>-->
+
+<!--        <com.google.android.material.button.MaterialButtonToggleGroup-->
+<!--            android:id="@+id/toggleButton3"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_margin="10dp"-->
+<!--            android:gravity="center"-->
+<!--            android:visibility="gone"-->
+<!--            app:checkedButton="@+id/everyone"-->
+<!--            app:selectionRequired="true"-->
+<!--            app:singleSelection="true">-->
+
+<!--            <Button-->
+<!--                android:id="@+id/everyone"-->
+<!--                style="?attr/materialButtonOutlinedStyle"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="@string/everyone" />-->
+
+<!--            <Button-->
+<!--                android:id="@+id/bat1"-->
+<!--                style="?attr/materialButtonOutlinedStyle"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="@string/batch_1" />-->
+
+<!--            <Button-->
+<!--                android:id="@+id/bat2"-->
+<!--                style="?attr/materialButtonOutlinedStyle"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="@string/batch_2" />-->
+
+<!--        </com.google.android.material.button.MaterialButtonToggleGroup>-->
+
+<!--        <Button-->
+<!--            android:id="@+id/submit"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginStart="50dp"-->
+<!--            android:layout_marginTop="15dp"-->
+<!--            android:layout_marginEnd="50dp"-->
+<!--            android:layout_marginBottom="100dp"-->
+<!--            android:text="@string/proceed"-->
+<!--            android:textSize="20sp"-->
+<!--            android:visibility="gone"-->
+<!--            tools:ignore="VisualLintButtonSize" />-->
+
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

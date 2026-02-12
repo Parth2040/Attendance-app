@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_item_Atten"
+        android:enabled="true"
+        android:icon="@drawable/attend"
+        android:title="Attendance"/>
+    <item
+        android:id="@+id/menu_item_history"
+        android:enabled="true"
+        android:icon="@drawable/history"
+        android:title="History"/>
+    <item
+        android:id="@+id/menu_item_save"
+        android:enabled="true"
+        android:icon="@drawable/download"
+        android:title="Save"/>
+</menu>

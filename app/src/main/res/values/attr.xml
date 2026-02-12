@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="primaryContainer" format="color" />
+    <attr name="greenContainer" format="reference|color" />
+    <attr name="onGreenContainer" format="reference|color" />
+
+</resources>
